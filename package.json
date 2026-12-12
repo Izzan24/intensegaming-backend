@@ -1,0 +1,30 @@
+{
+  "name": "intense-gaming-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.9",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/core": "^11.1.9",
+    "@nestjs/platform-express": "^11.1.9",
+    "@nestjs/schedule": "^12.0.4",
+    "@supabase/supabase-js": "^2.87.1",
+    "@types/sharp": "^0.31.1",
+    "multer": "^2.0.2",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.14",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^22.19.1",
+    "typescript": "^5.9.3"
+  }
+}
